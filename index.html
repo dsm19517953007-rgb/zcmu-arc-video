@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>浙江中医药大学的弧度 · 浙江中医药博物馆</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0e13;
+      color: #eef1f5;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 40px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 960px;
+    }
+    .kicker {
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: #c8aa6e;
+      margin-bottom: 10px;
+    }
+    h1 {
+      text-align: center;
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 500;
+      letter-spacing: 4px;
+      margin-bottom: 8px;
+    }
+    .sub {
+      text-align: center;
+      font-size: 14px;
+      color: #9aa4b2;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+    .player-card {
+      background: #121720;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 22px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 24px;
+      border-radius: 999px;
+      font-size: 14px;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-primary {
+      background: linear-gradient(135deg, #d7b777, #b9924d);
+      color: #111419;
+      font-weight: 600;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.07);
+      color: #dde3ec;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .meta {
+      margin-top: 26px;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 13px;
+      color: #9aa4b2;
+      line-height: 1.85;
+    }
+    .meta strong { color: #e6ebf2; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker">ZHEJIANG CHINESE MEDICAL UNIVERSITY</div>
+    <h1>浙江中医药大学的弧度</h1>
+    <p class="sub">以浙江中医药博物馆为叙事主线 · 47 镜纯圆弧 60fps 精确卡点创意短片</p>
+
+    <div class="player-card">
+      <video controls playsinline preload="metadata" poster="poster.jpg">
+        <source src="video.mp4" type="video/mp4" />
+        您的浏览器不支持 HTML5 视频播放，请点击下方按钮下载原片观看。
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="video.mp4" download="浙江中医药大学的弧度_博物馆主线版_1080p60.mp4">下载 1080p 60帧 原片 (20.7 MB)</a>
+      <a class="btn btn-secondary" href="https://github.com/dsm19517953007-rgb/zcmu-arc-video" target="_blank" rel="noopener">查看 GitHub 仓库</a>
+    </div>
+
+    <section class="meta">
+      <div><strong>叙事脉络（五幕闭环）：</strong></div>
+      <div>① <strong>一楼中厅</strong>：杏林风韵三环圆拱 → 天地人星象圆窗 → 镇馆之宝针灸铜人</div>
+      <div>② <strong>二楼医史馆</strong>：名医扇面 → 青铜葫芦、云纹铜盘、古法碾药船、药臼、戥子秤与历代馆藏药罐</div>
+      <div>③ <strong>三楼中药馆</strong>：经典“浙八味” → “新浙八味”与道地灵芝、西红花等名珍异草</div>
+      <div>④ <strong>岐黄济世</strong>：饮片炮制 → 古法蜜丸与煎煮养生 → 浙中本草茶与传统理疗 → 滨文银杏</div>
+      <div>⑤ <strong>薪火归源</strong>：星火艾绒“这里是” → 首尾闭环回归“浙江中医药大学 · 浙江中医药博物馆 · 求本远志”</div>
+    </section>
+  </main>
+</body>
+</html>
